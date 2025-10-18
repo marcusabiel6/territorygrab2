@@ -1,0 +1,33 @@
+<div style="font-family:sans-serif; text-align:center;">
+  <h2>Territory Grab</h2>
+  <p>Click a square to claim it. Plan carefully!</p>
+  <div style="display:grid; grid-template-columns: repeat(5, 60px); gap:5px; justify-content:center; margin:20px auto;">
+    <label style="width:60px; height:60px; display:block; border:1px solid #333; background:white; cursor:pointer;">
+      <input type="checkbox" style="display:none;">
+      <div style="width:100%; height:100%; background:white;"></div>
+    </label>
+    <label style="width:60px; height:60px; display:block; border:1px solid #333; background:white; cursor:pointer;">
+      <input type="checkbox" style="display:none;">
+      <div style="width:100%; height:100%; background:white;"></div>
+    </label>
+    <label style="width:60px; height:60px; display:block; border:1px solid #333; background:white; cursor:pointer;">
+      <input type="checkbox" style="display:none;">
+      <div style="width:100%; height:100%; background:white;"></di
+    </label>
+    <label style="width:60px; height:60px; display:block; border:1px solid #333; background:white; cursor:pointer;">
+      <input type="checkbox" style="display:none;">
+      <div style="width:100%; height:100%; background:white;"></div>
+    </label>
+    <label style="width:60px; height:60px; display:block; border:1px solid #333; background:white; cursor:pointer;">
+      <input type="checkbox" style="display:none;">
+      <div style="width:100%; height:100%; background:white;"></div>
+    </label>
+    <!-- Repeat the above 25 times for a 5x5 grid -->
+  </div>
+</div>
+
+<style>
+input[type=checkbox]:checked + div {
+  background: lightblue;
+}
+</style>
